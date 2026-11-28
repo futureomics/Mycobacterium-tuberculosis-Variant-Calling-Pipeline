@@ -112,7 +112,7 @@ flowchart TD
 ### Option 1: Google Colab
 
 1. Open [Google Colab](https://colab.research.google.com/).
-2. Upload the `Untitled53.ipynb` notebook.
+2. Upload the `Mycobacterium tuberculosis Variant Calling Pipeline.ipynb` notebook.
 3. Connect to a runtime.
 4. Select **Runtime → Run all**.
 5. Download the generated results archive.
@@ -140,7 +140,7 @@ pip install pandas requests matplotlib seaborn jupyter
 Launch Jupyter Notebook:
 
 ```bash
-jupyter notebook Untitled53.ipynb
+jupyter notebook Mycobacterium tuberculosis Variant Calling Pipeline.ipynb
 ```
 
 For local execution, adapt the Google Colab-specific `/content/` paths used during SnpEff installation.
@@ -307,7 +307,7 @@ The pipeline generates:
 ```text
 MTB-Variant-Calling-Pipeline/
 │
-├── Untitled53.ipynb
+├── Mycobacterium tuberculosis Variant Calling Pipeline.ipynb
 ├── README.md
 │
 ├── data/
